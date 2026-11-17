@@ -1,0 +1,119 @@
+# ==============================================================================
+# General & OS / IDE Files
+# ==============================================================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.env
+.env.*
+!.env.example
+
+# ==============================================================================
+# Python (parcel-api & locker-gateway)
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Testing & Linters
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# Databases (SQLite local dev)
+*.sqlite3
+*.db
+
+# ==============================================================================
+# Kotlin & Android (android-app)
+# ==============================================================================
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Files for the ART/Dalvik VM
+*.class
+
+# Generated files
+android-app/bin/
+android-app/gen/
+android-app/out/
+android-app/release/
+
+# Gradle files
+.gradle/
+android-app/**/build/
+
+# Local configuration file (SDK path, local API URLs, etc.)
+local.properties
+
+# Android Studio / IntelliJ captures & logs
+captures/
+.navigation/
+*.jks
+*.keystore
+!debug.keystore
+google-services.json
+
+# ==============================================================================
+# ESP-IDF / PlatformIO / Arduino (locker-firmware)
+# ==============================================================================
+# ESP-IDF build & configuration files
+locker-firmware/build/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+managed_components/
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Arduino / C++ compiled artifacts
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+
+# Local secrets / Wi-Fi credentials header (keep a config.example.h instead)
+config.h
+secrets.h
